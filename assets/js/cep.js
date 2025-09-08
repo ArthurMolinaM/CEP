@@ -51,7 +51,8 @@ buscarCepBtn.addEventListener('click', buscarCep);
 cepInput.addEventListener('input',(e) => {
     let valorDigitado = limparCep(e.target.value);
     if(valorDigitado.length > 5){
-        valorDigitado = valorDigitado.slice(0, 5) + '-' + valorDigitado.slice(5,0);
+        valorDigitado =
+        valorDigitado = valorDigitado.slice(0, 5) + '-' + valorDigitado.slice(5,8);
     }
     e.target.value = valorDigitado;
 })
