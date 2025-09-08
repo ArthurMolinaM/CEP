@@ -14,7 +14,11 @@ function limparCep(valor){
 
 // Montando a função que chama a API e retorna os dados do CEP
  async function buscarCep(){
-   const cep =  limparCep(cepInput.value);
+
+  document.querySelector('#complemento').value ='';
+  document.querySelector('#numero').value = '';
+  const cep = limparCep(cepInput.value);
+
 
 //    Verificando se o Cep tem 08 digitos
   if(cep.length === 8){
